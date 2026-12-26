@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Oswald:wght@200..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&family=Oswald:wght@200..700&family=Patrick+Hand&display=swap');
+
+body {background-color: rgb(44, 25, 4);
+margin: 40px;
+text-align: center;
+font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200px;
+  font-style: normal;
+  
+}
+
+
+h1{color: #fffefe;border: 2px; margin:0%;font-size: 28px;
+
+   font-family: "Comic Relief", system-ui;
+  font-weight: 600;
+  font-style: normal;
+}
+#headsup{font-size: 15px;}
+
+h2{color: rgb(255, 133, 122); font-size: 18px; background: #210d0d;display: inline-block;border-radius: 30px;padding:10px;
+    font-family: "Patrick Hand", cursive;
+  font-weight: 400;
+  font-style: normal;
+ }
+#count {display:block;  width:115px; color: #433207; background: #c8a78a;border-radius: 30px;padding: 10px;}
+#jarImg {height: 550px;image-rendering: pixelated;}
+
+.outline {
+    background: transparent;
+    color: inherit;
+}
+
+.wish {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+ 
+.wish:hover {
+    transform: translate(-50%, -50%) scale(1.2);
+}
+ 
+#jar.placing .wish {
+    pointer-events: none;
+}
